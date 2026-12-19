@@ -1,0 +1,4 @@
+SELECT Capital
+FROM country
+ORDER BY Capital DESC
+LIMIT 15
