@@ -1,0 +1,3 @@
+SELECT DISTINCT Region
+FROM country
+LIMIT 4;
