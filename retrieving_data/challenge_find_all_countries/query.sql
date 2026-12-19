@@ -1,0 +1,3 @@
+SELECT DISTINCT Name
+FROM Country 
+LIMIT 15
