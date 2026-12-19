@@ -1,0 +1,3 @@
+SELECT DISTINCT Name, Id
+FROM Country 
+LIMIT 15
